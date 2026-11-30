@@ -6,7 +6,7 @@
 
 ## 1. Chosen scenario
 
-**Path:**· RouteLogic Velocity (B2B) · my own initiative_
+**Path:**· RouteLogic Velocity (B2B) ·
 
 _One line on why you picked it._ This is bit in line to our area/domain working with the logistics
 
@@ -15,27 +15,33 @@ _One line on why you picked it._ This is bit in line to our area/domain working 
 _The big-picture business risk. If the company does nothing for 12 months, what happens to its market position?_
 
 If RouteLogic does nothing for the next 12 months, it becomes the system of record but not the system of work. Field teams will continue using phone photos, WhatsApp/SMS groups, and ad hoc spreadsheets, causing route execution data to bypass the platform. Over time, enterprise customers will question why they are paying for RouteLogic's compliance, reporting, and planning capabilities when the critical operational workflow happens outside the product. RouteLogic risks being displaced by a field-first competitor that starts with execution and expands upward into enterprise functionality.
-> If we do nothing for 12 months, the company will…
+
 
 ## 3. The moment of misery
 
-_The specific point where the product fails the user, forcing a manual workaround (Google, spreadsheets, group texts, a competitor)._
+The moment of misery occurs when a logistics coordinator is trying to make a time-sensitive operational decision and discovers that Velocity is slowing them down instead of helping them act.
 
-> The user is currently forced to…
-A driver encounters a damaged shipment, takes a photo on their phone, sends it to a group chat, waits for instructions, and later re-enters details into RouteLogic, if they remember at all. The company loses real-time visibility, compliance records become incomplete, dispatchers chase information across multiple channels, and executives see reports built on delayed or missing data.
+A typical scenario:
+
+A customer calls asking where a shipment is, a driver reports a delay, or a route needs to be reassigned. The coordinator opens Velocity expecting answers, but instead spends several minutes navigating screens, exporting data, cross-checking information, and manually calculating the best next action.
+
+At that moment, the user abandons Velocity as their primary decision-making tool.
 
 ## 4. Problem hook
 
 _One urgent sentence fusing the business risk and the user pain, your pitch for why this is the most important thing to work on right now._
 
-> We must solve [business risk] by addressing [user pain]…When delivery teams work around RouteLogic, the business loses visibility, compliance, and control. For drivers and dispatchers who need answers in seconds, RouteLogic turns photos, incidents, and communication into real-time operational intelligence before small problems become expensive ones.
+Our frontline users are abandoning Velocity to get their jobs done, and every workaround they create makes us more vulnerable to simpler competitors that actually deliver speed.
 
 ## 5. Value proposition
 
 _Who it's for, the new value, and why it's urgent to launch now._
 
-> For **[who]**, we will **[value]** because **[urgent why]**.
-> Every delivery issue handled through texts and phone photos creates compliance risk, delays resolution, and leaves the business blind. For drivers and dispatchers managing deliveries in the field, RouteLogic is the fastest way to capture issues, communicate, and take action, while automatically creating the trusted operational record that compliance, operations, and executives rely on.
+New vALUE
+Velocity transforms RouteLogic from a system of record back into a system of action, helping coordinators resolve exceptions, reroute shipments, and make critical decisions in seconds instead of minutes, without leaving the platform.
+
+Why its urgent Now
+Every day coordinators spend outside Velocity in spreadsheets, Teams, and competitor tools reinforces the perception that the platform is slow and cumbersome. The longer those workarounds become embedded in customer operations, the harder it becomes to retain accounts, expand usage, and defend against simpler competitors positioning speed as their advantage.
 
 ## 6. Cold-read self-review
 
