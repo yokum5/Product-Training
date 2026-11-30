@@ -49,9 +49,9 @@ _Read your hook back as a skeptical stakeholder. If you don't feel the urgency, 
 
 | Question | Your answer |
 |---|---|
-| Is the business risk high-stakes enough to justify a new initiative? | _____ |
-| Is the moment of misery systemic, or just an edge case? | _____ |
-| Does the value proposition actually remove the obstacle? | _____ |
+| Is the business risk high-stakes enough to justify a new initiative? | High-stake |
+| Is the moment of misery systemic, or just an edge case? | Systematic Problem|
+| Does the value proposition actually remove the obstacle? |Yes|
 
 ## 7. Finalized hypothesis _(complete in Module 3)_
 
