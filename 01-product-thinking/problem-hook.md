@@ -128,13 +128,7 @@ RouteLogic Velocity is losing enterprise customers because frontline coordinator
 
 ## 5. Value proposition
 
-_Who it's for, the new value, and why it's urgent to launch now._
-
-New vALUE
-Velocity transforms RouteLogic from a system of record back into a system of action, helping coordinators resolve exceptions, reroute shipments, and make critical decisions in seconds instead of minutes, without leaving the platform.
-
-Why its urgent Now
-Every day coordinators spend outside Velocity in spreadsheets, Teams, and competitor tools reinforces the perception that the platform is slow and cumbersome. The longer those workarounds become embedded in customer operations, the harder it becomes to retain accounts, expand usage, and defend against simpler competitors positioning speed as their advantage.
+Velocity transforms RouteLogic from a system coordinators have to manage into a system that helps them make decisions instantly, reducing operational effort while preserving enterprise-grade capability.
 
 ## 6. Cold-read self-review
 
