@@ -142,7 +142,7 @@ _Read your hook back as a skeptical stakeholder. If you don't feel the urgency, 
 
 ## 7. Finalized hypothesis _(complete in Module 3)_
 
-> Based on [qual + quant evidence], I believe that [solving X] for [persona] will result in [outcome], as measured by a [X%] change in [success metric]. I will protect [guardrail metric] and make a go/no-go decision after [decision window].
+I expect this behavior change to improve frontline adoption, reduce complexity-driven churn risk, and strengthen retention by restoring Velocity as the fastest way to perform daily work. I will protect Core Dispatch satisfaction (CSAT ≥ 4.3 and Dispatch Board adoption ≥ 85%) and will make a go/no-go decision after a 90-day pilot with at least three enterprise accounts
 
 ## Link to full artifact
 
